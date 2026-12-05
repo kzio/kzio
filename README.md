@@ -48,31 +48,24 @@ Front-end  ▰▰▰▰▰▰▰▱▱▱   Vue.js · TypeScript
 
 <table>
 <tr>
-<td colspan="2" valign="top">
-
-### 🐉 Grimoire
-**Un D&D Manager pensé pour la table de jeu**, côté Maître de jeu comme côté joueurs. Une API REST Laravel gère personnages, campagnes, combats partagés, boutiques et journal des joueurs, avec les règles de **D&D 5e et 5.5** vérifiées côté serveur. L'interface web Vue, en temps réel, s'appuie sur des types générés depuis le contrat OpenAPI.
-
-`Laravel` `PHP 8.3` `Sanctum` `Reverb` `OpenAPI` `PHPStan 7` `Vue 3` `TypeScript` `Vite` `Tailwind` `Pinia` `Vitest`
-
+<td valign="top">
+<b>🐉 Grimoire</b><br>
+<b>Un D&amp;D Manager pensé pour la table de jeu</b>, côté Maître de jeu comme côté joueurs. Une API REST Laravel gère personnages, campagnes, combats partagés, boutiques et journal des joueurs, avec les règles de <b>D&amp;D 5e et 5.5</b> vérifiées côté serveur. L'interface web Vue, en temps réel, s'appuie sur des types générés depuis le contrat OpenAPI.<br><br>
+<code>Laravel</code> <code>PHP 8.3</code> <code>Sanctum</code> <code>Reverb</code> <code>OpenAPI</code> <code>PHPStan 7</code> <code>Vue 3</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind</code> <code>Pinia</code> <code>Vitest</code>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🛒 Groceries
-**Planificateur de repas et de courses.** Recettes et ingrédients, planning de la semaine et listes de courses prêtes à cocher.
-
-`Laravel` `PHP` `Vite`
-
+<td valign="top">
+<b>🛒 Groceries</b><br>
+<b>Planificateur de repas et de courses.</b> Recettes et ingrédients, planning de la semaine et listes de courses prêtes à cocher.<br><br>
+<code>Laravel</code> <code>PHP</code> <code>Vite</code>
 </td>
-<td width="50%" valign="top">
-
-### 🪪 CV
-**Mon CV en ligne.** Site statique sans build, thème clair ou sombre selon le système, et version PDF via l'impression du navigateur.
-
-`HTML5` `CSS3` `JavaScript`
-
+</tr>
+<tr>
+<td valign="top">
+<b>🪪 CV</b><br>
+<b>Mon CV en ligne.</b> Site statique sans build, thème clair ou sombre selon le système, et version PDF via l'impression du navigateur.<br><br>
+<code>HTML5</code> <code>CSS3</code> <code>JavaScript</code>
 </td>
 </tr>
 </table>
