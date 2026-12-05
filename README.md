@@ -7,7 +7,7 @@
 <br/>
 
 <a href="https://github.com/kzio">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=36BCF7&center=true&vCenter=true&width=640&lines=Lead+D%C3%A9veloppeur+Web+%C2%B7+Strasbourg;Laravel%2C+Vue.js+et+PostgreSQL;Applications+m%C3%A9tier%2C+sites+et+e-commerce;Docker%2C+CI%2FCD+et+IA+pour+livrer+vite" alt="Lead Développeur Web · Laravel · Vue.js · PostgreSQL" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=36BCF7&center=true&vCenter=true&width=640&lines=Lead+D%C3%A9veloppeur+Web+%C2%B7+Strasbourg;Laravel%2C+Vue.js%2C+TypeScript+et+PostgreSQL;Applications+m%C3%A9tier%2C+sites+et+e-commerce;Docker%2C+CI%2FCD+et+IA+pour+livrer+vite" alt="Lead Développeur Web · Laravel · Vue.js · TypeScript · PostgreSQL" />
 </a>
 
 <br/>
@@ -21,13 +21,13 @@
 
 ## 👋 À propos
 
-Développeur web depuis 2009, aujourd'hui **lead développeur chez Les porteclés de l'immobilier**, à Strasbourg. Je construis des **applications métier**, des sites et des boutiques en ligne, avec Laravel, Vue.js et PostgreSQL au quotidien, et Docker, la CI/CD et l'IA pour automatiser et accélérer la livraison.
+Développeur web depuis 2009, aujourd'hui **lead développeur chez Les porteclés de l'immobilier**, à Strasbourg. Je construis des **applications métier**, des sites et des boutiques en ligne, avec Laravel, Vue.js, TypeScript et PostgreSQL au quotidien, et Docker, la CI/CD et l'IA pour automatiser et accélérer la livraison.
 
 Avant, j'ai connu la SSII, l'agence digitale (Ruby on Rails) et plus de trois ans de freelance : j'aime autant comprendre le besoin métier que livrer le code.
 
 ```text
 Back-end   ▰▰▰▰▰▰▰▰▰▱   PHP · Laravel
-Front-end  ▰▰▰▰▰▰▰▱▱▱   Vue.js · Inertia.js
+Front-end  ▰▰▰▰▰▰▰▱▱▱   Vue.js · TypeScript
 ```
 
 ## 🧰 Stack
@@ -72,6 +72,16 @@ Front-end  ▰▰▰▰▰▰▰▱▱▱   Vue.js · Inertia.js
 **Planificateur de repas et de courses.** Recettes et ingrédients, planning de la semaine et listes de courses prêtes à cocher.
 
 `Laravel` `PHP` `Vite`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🪪 CV
+**Mon CV en ligne.** Site statique sans build, thème clair ou sombre selon le système, et version PDF via l'impression du navigateur.
+
+`HTML5` `CSS3` `JavaScript`
 
 </td>
 </tr>
