@@ -48,25 +48,17 @@ Front-end  ▰▰▰▰▰▰▰▱▱▱   Vue.js · TypeScript
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-### 🐉 Grimoire · API
-**Le cœur du D&D Manager.** API REST Laravel pour gérer personnages, campagnes, combats partagés, boutiques et journal des joueurs, avec les règles de **D&D 5e et 5.5** vérifiées côté serveur.
+### 🐉 Grimoire
+**Un D&D Manager pensé pour la table de jeu**, côté Maître de jeu comme côté joueurs. Une API REST Laravel gère personnages, campagnes, combats partagés, boutiques et journal des joueurs, avec les règles de **D&D 5e et 5.5** vérifiées côté serveur. L'interface web Vue, en temps réel, s'appuie sur des types générés depuis le contrat OpenAPI.
 
-`Laravel` `PHP 8.3` `Sanctum` `Reverb` `OpenAPI` `PHPStan 7`
-
-</td>
-<td width="50%" valign="top">
-
-### 📜 Grimoire · App
-**L'interface web du D&D Manager**, pensée pour la table de jeu, côté Maître de jeu comme côté joueurs, avec du temps réel et des types générés depuis le contrat OpenAPI.
-
-`Vue 3` `TypeScript` `Vite` `Tailwind` `Pinia` `Vitest`
+`Laravel` `PHP 8.3` `Sanctum` `Reverb` `OpenAPI` `PHPStan 7` `Vue 3` `TypeScript` `Vite` `Tailwind` `Pinia` `Vitest`
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 🛒 Groceries
 **Planificateur de repas et de courses.** Recettes et ingrédients, planning de la semaine et listes de courses prêtes à cocher.
@@ -74,9 +66,7 @@ Front-end  ▰▰▰▰▰▰▰▱▱▱   Vue.js · TypeScript
 `Laravel` `PHP` `Vite`
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 🪪 CV
 **Mon CV en ligne.** Site statique sans build, thème clair ou sombre selon le système, et version PDF via l'impression du navigateur.
