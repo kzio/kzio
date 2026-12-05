@@ -49,23 +49,29 @@ Front-end  ▰▰▰▰▰▰▰▱▱▱   Vue.js · TypeScript
 <table>
 <tr>
 <td valign="top">
+<br>
 <b>🐉 Grimoire</b><br>
 <b>Un D&amp;D Manager pensé pour la table de jeu</b>, côté Maître de jeu comme côté joueurs. Une API REST Laravel gère personnages, campagnes, combats partagés, boutiques et journal des joueurs, avec les règles de <b>D&amp;D 5e et 5.5</b> vérifiées côté serveur. L'interface web Vue, en temps réel, s'appuie sur des types générés depuis le contrat OpenAPI.<br><br>
-<code>Laravel</code> <code>PHP 8.3</code> <code>Sanctum</code> <code>Reverb</code> <code>OpenAPI</code> <code>PHPStan 7</code> <code>Vue 3</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind</code> <code>Pinia</code> <code>Vitest</code>
+<code>Laravel</code> <code>PHP 8.3</code> <code>Sanctum</code> <code>Reverb</code> <code>OpenAPI</code> <code>PHPStan 7</code> <code>Vue 3</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind</code> <code>Pinia</code> <code>Vitest</code><br>
+<br>
 </td>
 </tr>
 <tr>
 <td valign="top">
+<br>
 <b>🛒 Groceries</b><br>
 <b>Planificateur de repas et de courses.</b> Recettes et ingrédients, planning de la semaine et listes de courses prêtes à cocher.<br><br>
-<code>Laravel</code> <code>PHP</code> <code>Vite</code>
+<code>Laravel</code> <code>PHP</code> <code>Vite</code><br>
+<br>
 </td>
 </tr>
 <tr>
 <td valign="top">
+<br>
 <b>🪪 CV</b><br>
 <b>Mon CV en ligne.</b> Site statique sans build, thème clair ou sombre selon le système, et version PDF via l'impression du navigateur.<br><br>
-<code>HTML5</code> <code>CSS3</code> <code>JavaScript</code>
+<code>HTML5</code> <code>CSS3</code> <code>JavaScript</code><br>
+<br>
 </td>
 </tr>
 </table>
