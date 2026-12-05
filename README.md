@@ -90,7 +90,11 @@ Front-end  ▰▰▰▰▰▰▰▱▱▱   Vue · TypeScript
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kzio&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak GitHub" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=kzio&theme=tokyonight&hide_border=true&background=0d1117" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=kzio&theme=default&hide_border=true&background=ffffff&ring=2c5364&fire=36BCF7&currStreakLabel=2c5364" />
+  <img alt="Streak GitHub" src="https://github-readme-streak-stats.herokuapp.com/?user=kzio&theme=tokyonight&hide_border=true&background=0d1117" />
+</picture>
 
 </div>
 
