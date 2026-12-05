@@ -2,6 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f2027,50:203a43,100:2c5364&text=Kevin&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=Lead%20D%C3%A9veloppeur%20Fullstack&descAlignY=58&descSize=18&animation=fadeIn" alt="Kevin, Lead Développeur Fullstack" width="100%"/>
 
+<img src="./assets/logo.jpg" alt="Logo" width="96" />
+
+<br/>
+
 <a href="https://github.com/kzio">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=36BCF7&center=true&vCenter=true&width=640&lines=Lead+D%C3%A9veloppeur+Fullstack;PHP+%2F+Laravel+c%C3%B4t%C3%A9+back;Vue+%2F+TypeScript+c%C3%B4t%C3%A9+front;Des+API+solides%2C+des+interfaces+soign%C3%A9es" alt="Lead Développeur Fullstack · PHP / Laravel · Vue / TypeScript" />
 </a>
@@ -9,7 +13,7 @@
 <br/>
 
 ![Visites](https://komarev.com/ghpvc/?username=kzio&style=flat-square&color=2c5364&label=VISITES)
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](URL_LINKEDIN) -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kevin%20Zins-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://fr.linkedin.com/in/kevin-zins-192775110)
 
 </div>
 
@@ -30,7 +34,7 @@ Front-end  ▰▰▰▰▰▰▰▱▱▱   Vue · TypeScript
 
 **Back-end** &nbsp;·&nbsp; **Front-end** &nbsp;·&nbsp; **Outils**
 
-<img src="https://skillicons.dev/icons?i=php,laravel,sqlite&perline=3&theme=dark" alt="Back-end" />
+<img src="https://skillicons.dev/icons?i=php,laravel,postgres,mysql,sqlite&perline=5&theme=dark" alt="Back-end" />
 &nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=vue,ts,vite,tailwind&perline=4&theme=dark" alt="Front-end" />
 &nbsp;&nbsp;
