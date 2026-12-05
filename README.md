@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f2027,50:203a43,100:2c5364&text=Kevin&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=Lead%20D%C3%A9veloppeur%20Fullstack&descAlignY=58&descSize=18&animation=fadeIn" alt="Kevin, Lead Développeur Fullstack" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f2027,50:203a43,100:2c5364&text=Kevin&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=Lead%20D%C3%A9veloppeur%20Web&descAlignY=58&descSize=18&animation=fadeIn" alt="Kevin Zins, Lead Développeur Web" width="100%"/>
 
 <img src="./assets/logo.jpg" alt="Logo" width="96" />
 
 <br/>
 
 <a href="https://github.com/kzio">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=36BCF7&center=true&vCenter=true&width=640&lines=Lead+D%C3%A9veloppeur+Fullstack;PHP+%2F+Laravel+c%C3%B4t%C3%A9+back;Vue+%2F+TypeScript+c%C3%B4t%C3%A9+front;Des+API+solides%2C+des+interfaces+soign%C3%A9es" alt="Lead Développeur Fullstack · PHP / Laravel · Vue / TypeScript" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=36BCF7&center=true&vCenter=true&width=640&lines=Lead+D%C3%A9veloppeur+Web+%C2%B7+Strasbourg;Laravel%2C+Vue.js+et+PostgreSQL;Applications+m%C3%A9tier%2C+sites+et+e-commerce;Docker%2C+CI%2FCD+et+IA+pour+livrer+vite" alt="Lead Développeur Web · Laravel · Vue.js · PostgreSQL" />
 </a>
 
 <br/>
@@ -21,11 +21,13 @@
 
 ## 👋 À propos
 
-Lead développeur **fullstack, orienté back-end** : je passe le plus clair de mon temps sur l'architecture, les API et la qualité du code, sans jamais perdre de vue l'interface qui va avec.
+Développeur web depuis 2009, aujourd'hui **lead développeur chez Les porteclés de l'immobilier**, à Strasbourg. Je construis des **applications métier**, des sites et des boutiques en ligne, avec Laravel, Vue.js et PostgreSQL au quotidien, et Docker, la CI/CD et l'IA pour automatiser et accélérer la livraison.
+
+Avant, j'ai connu la SSII, l'agence digitale (Ruby on Rails) et plus de trois ans de freelance : j'aime autant comprendre le besoin métier que livrer le code.
 
 ```text
 Back-end   ▰▰▰▰▰▰▰▰▰▱   PHP · Laravel
-Front-end  ▰▰▰▰▰▰▰▱▱▱   Vue · TypeScript
+Front-end  ▰▰▰▰▰▰▰▱▱▱   Vue.js · Inertia.js
 ```
 
 ## 🧰 Stack
@@ -34,7 +36,7 @@ Front-end  ▰▰▰▰▰▰▰▱▱▱   Vue · TypeScript
 
 **Back-end** &nbsp;·&nbsp; **Front-end** &nbsp;·&nbsp; **Outils**
 
-<img src="https://skillicons.dev/icons?i=php,laravel,postgres,mysql,sqlite&perline=5&theme=dark" alt="Back-end" />
+<img src="https://skillicons.dev/icons?i=php,laravel,rails,postgres,mysql,sqlite&perline=6&theme=dark" alt="Back-end" />
 &nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=vue,ts,vite,tailwind&perline=4&theme=dark" alt="Front-end" />
 &nbsp;&nbsp;
